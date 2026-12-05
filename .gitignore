@@ -1,0 +1,4 @@
+*.env
+!config.example.env
+settings-backup-*.json
+__pycache__/
