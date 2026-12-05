@@ -126,6 +126,13 @@ The script has no telemetry and no server of its own. It sends **only what you c
 
 Every request carries the user agent `phonebox-homelab/<version>`.
 
+## Changes to PhoneBox settings
+
+The script itself changes no settings: it only sends pushed values (`homelab`, `homelab-status`, `game-deals`) and
+notifications. `add_page.py`, if you run it, adds one page with id `homelab` and one Custom HTML widget, after saving
+the current settings to `settings-backup-<time>.json`; `add_page.py --remove` takes that page away again. Turning on
+Wi-Fi in PhoneBox, which the webhook port needs, is your own step.
+
 ## Uninstall
 
 On the server:
@@ -155,4 +162,5 @@ If they come later they will be off by default, with each action listed here.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). This is a community add-on: it is not made or reviewed by the PhoneBox project.
+MIT, see [LICENSE](LICENSE). This is a community add-on, maintained by [@Rontaro](https://github.com/Rontaro): it is
+not made or reviewed by the PhoneBox project. Problems and ideas go to this repository's issues.
